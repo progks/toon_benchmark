@@ -1,0 +1,184 @@
+ReportID,Type,PrimaryDataset,Program,OutputFile,Title,Population,Analysis
+T001,Table,ADSL,t_demog.sas,T001-Demographics.rtf,Demographics,Safety Set,Summarize demographics by analysis population.
+T002,Table,ADSL,t_demog.sas,T002-Randomized-Demographics.rtf,Demographics by Planned Treatment,Randomized Subjects,Use planned treatment (TRT01P) for the column groups.
+T003,Table,ADVS,t_vs.sas,T003-Baseline-Anthropometry.rtf,Baseline Anthropometric Measurements,Safety Set,"Use ABLFL=Y for height, weight, BMI and body surface area."
+T004,Table,ADVS,t_bds_numeric.sas,T004-Baseline-Pressure.rtf,Baseline Blood Pressure and Pulse by Position,Safety Set,"Summarize ABLFL=Y by parameter, baseline type and analysis time point."
+T005,Table,ADSL,t_demog.sas,T005-Screen-Failure-Demographics.rtf,Demographics of Screen Failures,Screen Failures,Summarize demographics by analysis population.
+T006,Table,ADSL,t_disposition.sas,T006-Screen-Failures-by-Site.rtf,Screen Failures by Region and Site,All ADSL Subjects,"Summarize disposition, treatment assignments and study milestones."
+T007,Table,ADSL,t_disposition.sas,T007-Screening-Pathway.rtf,Screening and Treatment Milestones,All ADSL Subjects,"Summarize disposition, treatment assignments and study milestones."
+T008,Table,ADSL,t_disposition.sas,T008-Assignment-Matrix.rtf,Planned versus Actual Treatment,Randomized Subjects,Cross-tabulate planned versus actual treatment among randomized subjects.
+T009,Table,ADSL,t_disposition.sas,T009-Randomization-by-Site.rtf,Randomized Subjects by Site,Randomized Subjects,Use planned treatment (TRT01P) for the column groups.
+T010,Table,ADSL,t_disposition.sas,T010-Treatment-by-Site.rtf,Treated Subjects by Site,Treated Subjects,"Summarize disposition, treatment assignments and study milestones."
+T011,Table,ADSL,t_disposition.sas,T011-Population-Membership.rtf,Analysis Populations by Planned Assignment,All ADSL Subjects,Use planned treatment (TRT01P) for the column groups.
+T012,Table,ADSL,t_disposition.sas,T012-Follow-Up-Coverage.rtf,Availability of Follow-up Information,Safety Set,"Summarize disposition, treatment assignments and study milestones."
+T013,Table,ADSL,t_disposition.sas,T013-Non-Safety-Assignment.rtf,Assignment and Randomization Outside the Safety Set,All ADSL Subjects,"Summarize disposition, treatment assignments and study milestones."
+T014,Table,ADSL,t_disposition.sas,T014-Missing-Treatment-Data.rtf,Missing Treatment Data by Study Status,Safety Set,"Summarize disposition, treatment assignments and study milestones."
+T015,Table,ADSL,t_disposition.sas,T015-Safety-Disposition.rtf,Study Disposition by Actual Treatment,Safety Set,"Summarize disposition, treatment assignments and study milestones."
+T016,Table,ADSL,t_disposition.sas,T016-Randomized-Disposition.rtf,Study Disposition by Age Group and Planned Treatment,Randomized Subjects,Use planned treatment (TRT01P) for the column groups.
+T017,Table,ADSL,t_disposition.sas,T017-Treatment-Concordance.rtf,Concordance of Planned and Actual Treatment,Safety Set,"Summarize disposition, treatment assignments and study milestones."
+T018,Table,ADEX,t_exposure.sas,T018-Dose-Adjustment-Flags.rtf,Overall Dose Adjustment Flags,Safety Set,Summarize dose adjustments and exposure parameters.
+T019,Table,ADSL,t_disposition.sas,T019-Study-Information.rtf,Study Information and Recorded Date Ranges,All ADSL Subjects,"Summarize disposition, treatment assignments and study milestones."
+T020,Table,ADEX,t_exposure.sas,T020-Overall-Exposure.rtf,Overall Dose and Treatment Duration,Safety Set,Summarize dose adjustments and exposure parameters.
+T021,Table,ADEX,t_exposure.sas,T021-Period-Exposure.rtf,Dose and Treatment Duration in Weeks 2 to 24,Safety Set,Summarize dose adjustments and exposure parameters.
+T022,Table,ADMH,t_mh.sas,T022-Medical-History.rtf,Medical History by System Organ Class and Preferred Term,Safety Set,Include recorded history and affirmative prespecified responses; retain uncoded occurrences.
+T023,Table,ADMH,t_mh.sas,T023-History-by-Sex.rtf,Medical History Subjects and Records by Sex,Safety Set,Include recorded history and affirmative prespecified responses; retain uncoded occurrences.
+T024,Table,ADMH,t_mh.sas,T024-History-Start.rtf,Medical History by Start Relative to First Dose,Safety Set,Include recorded history and affirmative prespecified responses; retain uncoded occurrences.
+T025,Table,ADMH,t_mh.sas,T025-History-End.rtf,Medical History by End Date Availability,Safety Set,Include recorded history and affirmative prespecified responses; retain uncoded occurrences.
+T026,Table,ADCM,t_cm.sas,T026-Prior-Medications.rtf,Prior Medications by Class and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T027,Table,ADCM,t_cm.sas,T027-Prior-Medication-Burden.rtf,Prior Medication Subjects and Records by Age Group,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T028,Table,ADCM,t_cm.sas,T028-On-Treatment-Medications.rtf,On-Treatment Medications by Class and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T029,Table,ADCM,t_cm.sas,T029-Common-Medications.rtf,Common On-Treatment Medications by Class and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T030,Table,ADCM,t_cm.sas,T030-All-Medication-Routes.rtf,All Medications by Route and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T031,Table,ADCM,t_cm.sas,T031-Prior-Medication-Routes.rtf,Prior Medications by Route and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T032,Table,ADCM,t_cm.sas,T032-Follow-Up-Medications.rtf,Follow-up Medications by Class and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T033,Table,ADCM,t_cm.sas,T033-On-Treatment-Routes.rtf,On-Treatment Medications by Route and Drug,Safety Set,Summarize medication use within the indicated analysis period and treatment group.
+T034,Table,ADVS,t_bds_numeric.sas,T034-Hemodynamics.rtf,Hemodynamic Measurements and Changes by Position and Visit,Safety Set,Scheduled individual measurements; display observed values and changes from baseline side by side.
+T035,Table,ADVS,t_bds_numeric.sas,T035-Anthropometry.rtf,Weight Temperature and Body Indices by Visit,Safety Set,Scheduled individual measurements; display observed values and changes from baseline side by side.
+T036,Table,ADAE,t_ae_time.sas,T036-Event-Duration.rtf,TEAE Duration by System Organ Class,Safety Set,Use qualifying event durations.
+T037,Table,ADAE,t_ae_time.sas,T037-Event-Duration.rtf,TEAE Duration by Severity,Safety Set,Use qualifying event durations.
+T038,Table,ADAE,t_ae_time.sas,T038-Event-Duration.rtf,TEAE Duration by Outcome,Safety Set,Use qualifying event durations.
+T039,Table,ADAE,t_ae_time.sas,T039-Longest-Duration.rtf,Maximum Known TEAE Duration per Affected Subject,Safety Set,Use the longest qualifying duration per subject.
+T040,Table,ADAE,t_ae_time.sas,T040-Event-Duration.rtf,TEAE Duration by Relationship,Safety Set,Use qualifying event durations.
+T041,Table,ADAE,t_ae_time.sas,T041-First-TEAE.rtf,Time to First TEAE,Safety Set,Use first qualifying onset per subject within the specified analysis group.
+T042,Table,ADAE,t_ae_time.sas,T042-First-Severe.rtf,Time to First Severe TEAE,Safety Set,Use first qualifying onset per subject within the specified analysis group.
+T043,Table,ADAE,t_ae_time.sas,T043-First-Onset.rtf,Time to First TEAE within System Organ Class,Safety Set,Use first qualifying onset per subject within the specified analysis group.
+T044,Table,ADAE,t_ae_time.sas,T044-First-Onset.rtf,Time to First TEAE within Relationship,Safety Set,Use first qualifying onset per subject within the specified analysis group.
+T045,Table,ADAE,t_ae_time.sas,T045-First-Onset.rtf,Time to First TEAE within Severity,Safety Set,Use first qualifying onset per subject within the specified analysis group.
+T046,Table,ADAE,t_ae_relationship.sas,T046-Relationship.rtf,Reported TEAE Relationship,Safety Set,Summarize adverse event relatedness within analysis strata.
+T047,Table,ADAE,t_ae_relationship.sas,T047-Relationship.rtf,TEAE Relationship by Sex,Safety Set,Summarize adverse event relatedness within analysis strata.
+T048,Table,ADAE,t_ae_relationship.sas,T048-Relationship.rtf,TEAE Relationship by Age Group,Safety Set,Summarize adverse event relatedness within analysis strata.
+T049,Table,ADAE,t_ae_relationship.sas,T049-Relationship.rtf,TEAE Severity within Relationship,Safety Set,Summarize adverse event relatedness within analysis strata.
+T050,Table,ADAE,t_ae_relationship.sas,T050-Relationship.rtf,TEAE Outcome within Relationship,Safety Set,Summarize adverse event relatedness within analysis strata.
+T051,Table,ADAE,t_ae_relationship.sas,T051-Relationship.rtf,TEAE Relationship within System Organ Class,Safety Set,Summarize adverse event relatedness within analysis strata.
+T052,Table,ADAE,t_ae_severity.sas,T052-Severity.rtf,Maximum TEAE Severity,Safety Set,"Summarize severity by subject, event or onset window."
+T053,Table,ADAE,t_ae_severity.sas,T053-Severity.rtf,Maximum TEAE Severity by Sex,Safety Set,"Summarize severity by subject, event or onset window."
+T054,Table,ADAE,t_ae_severity.sas,T054-Severity.rtf,Maximum TEAE Severity by Age Group,Safety Set,"Summarize severity by subject, event or onset window."
+T055,Table,ADAE,t_ae_severity.sas,T055-Severity.rtf,Maximum Severity of TEAEs Starting on Days 1 to 28,Safety Set,"Summarize severity by subject, event or onset window."
+T056,Table,ADAE,t_ae_severity.sas,T056-Severity.rtf,Maximum Severity of TEAEs Starting after Day 28,Safety Set,"Summarize severity by subject, event or onset window."
+T057,Table,ADAE,t_ae_severity.sas,T057-Severity.rtf,Maximum Severity of TEAEs with POSSIBLE Relationship,Safety Set,"Summarize severity by subject, event or onset window."
+T058,Table,ADAE,t_ae_severity.sas,T058-Severity.rtf,Maximum Severity of TEAEs with PROBABLE Relationship,Safety Set,"Summarize severity by subject, event or onset window."
+T059,Table,ADAE,t_ae_severity.sas,T059-Severity.rtf,Maximum Severity of Unresolved TEAEs,Safety Set,"Summarize severity by subject, event or onset window."
+T060,Table,ADAE,t_ae_severity.sas,T060-Severity.rtf,Maximum Severity of Resolved TEAEs,Safety Set,"Summarize severity by subject, event or onset window."
+T061,Table,ADAE,t_ae_severity.sas,T061-Severity.rtf,Severity Distribution of Treatment-Emergent Events,Safety Set,"Summarize severity by subject, event or onset window."
+T062,Table,ADAE,t_ae_severity.sas,T062-Severity.rtf,Maximum Severity of New TEAEs on Each of Days 1 to 7,Safety Set,"Summarize severity by subject, event or onset window."
+T063,Table,ADAE,t_ae_severity.sas,T063-Severity.rtf,Severity at First TEAE Onset on Days 1 to 7,Safety Set,"Summarize severity by subject, event or onset window."
+T064,Table,ADVS,t_bds_numeric.sas,T064-BP-Visits.rtf,Blood Pressure by Position across Visits,Safety Set,Summarize by parameter and position across visits in sequential panels.
+T065,Table,ADEG,t_bds_numeric.sas,T065-ECG-Visits.rtf,ECG Intervals by Analysis Time Point across Visits,Safety Set,Summarize by parameter and position across visits in sequential panels.
+T066,Table,ADPC,t_bds_numeric.sas,T066-Concentrations.rtf,Postdose Xanomeline Concentrations by Specimen and Day,Safety Set,Original postdose XAN records with ANL02FL=Y; exclude derived rows. No additional imputation.
+T067,Table,ADAE,t_ae_severity.sas,T067-Severity.rtf,Maximum Severity of New TEAEs by Onset Window,Safety Set,"Summarize severity by subject, event or onset window."
+T068,Table,ADAE,t_ae_severity.sas,T068-Severity.rtf,Severity at First TEAE Onset by Onset Window,Safety Set,"Summarize severity by subject, event or onset window."
+T069,Table,ADLB,t_bds_categories.sas,T069-Laboratory-Shifts.rtf,Liver Chemistry - Reference Range Shifts from Baseline,Safety Set,Scheduled follow-up shifts with ANL01FL=Y. Percentages use the baseline-category denominator.
+T070,Table,ADLB,t_bds_categories.sas,T070-Laboratory-Shifts.rtf,Hematology - Reference Range Shifts from Baseline,Safety Set,Scheduled follow-up shifts with ANL01FL=Y. Percentages use the baseline-category denominator.
+T071,Table,ADLB,t_bds_categories.sas,T071-Laboratory-Shifts.rtf,Renal Function and Electrolytes - Reference Range Shifts from Baseline,Safety Set,Scheduled follow-up shifts with ANL01FL=Y. Percentages use the baseline-category denominator.
+T072,Table,ADAE,t_ae_grades.sas,T072-TEAE-Grades.rtf,Highest TEAE Severity by System Organ Class and Preferred Term,Safety Set,"Worst severity per subject separately for any event, each system organ class and each preferred term."
+T073,Table,ADAE,t_ae_grades.sas,T073-TEAE-Grades.rtf,Highest TEAE Severity within Sex by Class and Term,Safety Set,"Worst severity per subject separately for any event, each system organ class and each preferred term."
+T074,Table,ADAE,t_ae_grades.sas,T074-TEAE-Grades.rtf,Highest Severity of Possibly or Probably Related TEAEs by Class and Term,Safety Set,"Worst severity per subject separately for any event, each system organ class and each preferred term."
+T075,Table,ADAE,t_ae_grades.sas,T075-TEAE-Grades.rtf,Highest TEAE Severity within Age Group by Class and Term,Safety Set,"Worst severity per subject separately for any event, each system organ class and each preferred term."
+T076,Table,ADAE,t_ae_socpt.sas,T076-TEAE-SOC-PT.rtf,Treatment-Emergent Adverse Events by SOC and PT,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T077,Table,ADAE,t_ae_socpt.sas,T077-TEAE-Terms.rtf,Common TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T078,Table,ADAE,t_ae_socpt.sas,T078-TEAE-Terms.rtf,Common Severe TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T079,Table,ADAE,t_ae_socpt.sas,T079-TEAE-Terms.rtf,TEAEs by Age Group by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T080,Table,ADAE,t_ae_socpt.sas,T080-TEAE-Terms.rtf,TEAEs with Hospitalization Flag by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T081,Table,ADAE,t_ae_socpt.sas,T081-TEAE-Terms.rtf,Life-Threatening TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T082,Table,ADAE,t_ae_socpt.sas,T082-TEAE-Terms.rtf,TEAEs with POSSIBLE Relationship by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T083,Table,ADAE,t_ae_socpt.sas,T083-TEAE-Terms.rtf,TEAEs with PROBABLE Relationship by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T084,Table,ADAE,t_ae_socpt.sas,T084-TEAE-Terms.rtf,TEAEs with REMOTE Relationship by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T085,Table,ADAE,t_ae_socpt.sas,T085-TEAE-Terms.rtf,TEAEs with NONE or Missing Relationship by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T086,Table,ADAE,t_ae_socpt.sas,T086-TEAE-Terms.rtf,Serious TEAEs with POSSIBLE or PROBABLE Relationship by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T087,Table,ADAE,t_ae_socpt.sas,T087-TEAE-Terms.rtf,Severe TEAEs with POSSIBLE or PROBABLE Relationship by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T088,Table,ADAE,t_ae_socpt.sas,T088-TEAE-Terms.rtf,Unresolved TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T089,Table,ADAE,t_ae_socpt.sas,T089-TEAE-Terms.rtf,Resolved TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T090,Table,ADAE,t_ae_socpt.sas,T090-TEAE-Terms.rtf,Serious TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T091,Table,ADAE,t_ae_socpt.sas,T091-TEAE-Terms.rtf,Severe TEAEs by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T092,Table,ADAE,t_ae_socpt.sas,T092-TEAE-Terms.rtf,TEAEs in Subjects Who Discontinued by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T093,Table,ADAE,t_ae_socpt.sas,T093-TEAE-Terms.rtf,TEAEs in Subjects Who Completed by System Organ Class and Preferred Term,Safety Set,Count distinct subjects independently at each level. Common terms must exceed 2% in an actual arm where applicable.
+T094,Table,ADAE,t_ae_overview.sas,T094-TEAE-Overview.rtf,Overview of Treatment-Emergent Adverse Events,Safety Set,Distinguish affected subjects from qualifying event records.
+T095,Table,ADAE,t_ae_overview.sas,T095-Event-Overview.rtf,TEAE Overview by Sex,Safety Set,Distinguish affected subjects from qualifying event records.
+T096,Table,ADAE,t_ae_overview.sas,T096-Event-Overview.rtf,Seriousness and Individual Criterion Flags for TEAEs,Safety Set,Distinguish affected subjects from qualifying event records.
+T097,Table,ADAE,t_ae_overview.sas,T097-Event-Overview.rtf,TEAE Seriousness Flags by Age Group,Safety Set,Distinguish affected subjects from qualifying event records.
+T098,Table,ADAE,t_ae_overview.sas,T098-Event-Overview.rtf,Serious TEAEs by Severity and Outcome,Safety Set,Distinguish affected subjects from qualifying event records.
+T099,Table,ADAE,t_ae_overview.sas,T099-Event-Overview.rtf,All Serious AEs by Treatment Emergence,Safety Set,Distinguish affected subjects from qualifying event records.
+T100,Table,ADAE,t_ae_overview.sas,T100-Event-Overview.rtf,All Severe AEs by Treatment Emergence,Safety Set,Distinguish affected subjects from qualifying event records.
+T101,Table,ADAE,t_ae_overview.sas,T101-Event-Overview.rtf,Severe TEAEs by Relationship and Outcome,Safety Set,Distinguish affected subjects from qualifying event records.
+T102,Table,ADAE,t_ae_overview.sas,T102-Event-Overview.rtf,TEAE Overview by End of Study Status,Safety Set,Distinguish affected subjects from qualifying event records.
+T103,Table,ADAE,t_ae_overview.sas,T103-Event-Overview.rtf,Death Criterion AEs by Seriousness and Treatment Emergence,Safety Set,Distinguish affected subjects from qualifying event records.
+T104,Table,ADAE,t_ae_overview.sas,T104-Event-Overview.rtf,First and Any TEAE Onset by Time Window,Safety Set,Distinguish affected subjects from qualifying event records.
+T105,Table,ADAE,t_ae_overview.sas,T105-Event-Overview.rtf,TEAE Burden per Safety Subject,Safety Set,Distinguish affected subjects from qualifying event records.
+T106,Table,ADAB,t_bds_categories.sas,T106-Antibody-Status.rtf,Baseline Anti-Drug Antibody Status,Safety Set,Evaluable requires both a numeric and a character result. Evaluability overlaps the result categories.
+T107,Table,ADAB,t_bds_categories.sas,T107-Antibody-Status.rtf,Overall Anti-Drug Antibody Status,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T108,Table,ADAB,t_bds_categories.sas,T108-Antibody-Status.rtf,Neutralizing Antibody Status in Subjects with Records,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T109,Table,ADAB,t_bds_categories.sas,T109-Antibody-Status.rtf,Treatment-Induced and Enhanced Antibodies,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T110,Table,ADAB,t_bds_categories.sas,T110-Antibody-Status.rtf,Persistent and Transient Antibodies,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T111,Table,ADAB,t_bds_categories.sas,T111-Antibody-Status.rtf,Treatment-Emergent Positive and Negative Indicators,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T112,Table,ADAB,t_bds_categories.sas,T112-Antibody-Status.rtf,Treatment-Unaffected and Unrelated Antibody Indicators,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T113,Table,ADAB,t_bds_numeric.sas,T113-ADA-Onset.rtf,Time to Onset of Anti-Drug Antibodies,Safety Set,Summarize observed weeks. Count missing values separately.
+T114,Table,ADAB,t_bds_numeric.sas,T114-ADA-Duration.rtf,Duration of Anti-Drug Antibodies,Safety Set,Summarize observed weeks. Count missing values separately.
+T115,Table,ADAB,t_bds_categories.sas,T115-Antibody-Status.rtf,Antibody Status by Visit and Derivation,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T116,Table,ADAB,t_bds_categories.sas,T116-Antibody-Status.rtf,Postbaseline Antibody Positivity by Visit,Safety Set,Evaluable requires both a numeric and a character result. Evaluability overlaps the result categories.
+T117,Table,ADAB,t_bds_categories.sas,T117-Antibody-Status.rtf,Treatment-Related Antibody Flags by Postbaseline Visit,Safety Set,Evaluable requires both a numeric and a character result. Evaluability overlaps the result categories.
+T118,Table,ADAB,t_bds_categories.sas,T118-Antibody-Status.rtf,Interpreted Antibody Results by Sample and Visit,Safety Set,"Count interpreted samples, not distinct subjects, by visit and derivation type."
+T119,Table,ADAB,t_bds_numeric.sas,T119-ADA-Titer.rtf,Binding Antibody Titer by Visit,Safety Set,Summarize binding titers on the reported scale by visit and derivation type.
+T120,Table,ADPP,t_bds_numeric.sas,T120-PK-Peak.rtf,Peak Concentration and Time to Peak,Safety Set,Summarize subject-level plasma PK values by parameter and actual treatment.
+T121,Table,ADPP,t_bds_numeric.sas,T121-PK-Area.rtf,Day 1 Plasma PK Parameters by Subject,Safety Set,Collapse identical PK profiles except SRCSEQ; one value per subject and parameter. Not interval-specific.
+T122,Table,ADPP,t_bds_numeric.sas,T122-PK-Terminal.rtf,Terminal Elimination Parameters,Safety Set,Summarize subject-level plasma PK values by parameter and actual treatment.
+T123,Table,ADAB,t_bds_categories.sas,T123-Antibody-Status.rtf,Antibody Status by Sex,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T124,Table,ADAB,t_bds_categories.sas,T124-Antibody-Status.rtf,Antibody Status by Age Group,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T125,Table,ADAB,t_bds_categories.sas,T125-Antibody-Status.rtf,Visit Antibody Status by Baseline Response,Safety Set,Summarize recorded antibody classifications within each displayed stratum.
+T126,Table,ADAB,t_bds_numeric.sas,T126-Titer-Sex.rtf,Binding Antibody Titer by Visit and Sex,Safety Set,Summarize binding titers on the reported scale by visit and derivation type.
+T127,Table,ADAB,t_bds_numeric.sas,T127-Titer-Age.rtf,Binding Antibody Titer by Visit and Age Group,Safety Set,Summarize binding titers on the reported scale by visit and derivation type.
+L001,Listing,ADAE,l_ae_special.sas,L001-AE-Details.rtf,Serious Adverse Events and Criterion Flags,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L002,Listing,ADAE,l_ae_special.sas,L002-AE-Details.rtf,Serious Adverse Event Timelines,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L003,Listing,ADAE,l_ae_special.sas,L003-AE-Details.rtf,Events with Hospitalization Flag,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L004,Listing,ADAE,l_ae_special.sas,L004-AE-Details.rtf,Events with Life-Threatening Flag,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L005,Listing,ADAE,l_ae_special.sas,L005-AE-Details.rtf,Events Reported as Unresolved,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L006,Listing,ADAE,l_ae_special.sas,L006-AE-Details.rtf,Events Missing Analysis End Date,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L007,Listing,ADAE,l_ae_special.sas,L007-AE-Details.rtf,Severe Events with Known Duration,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L008,Listing,ADAE,l_ae_special.sas,L008-AE-Details.rtf,Severe Events Missing Duration,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L009,Listing,ADAE,l_ae_special.sas,L009-AE-Details.rtf,TEAEs in Subjects Who Discontinued,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L010,Listing,ADEX,l_exposure.sas,L010-Adjustment-AE.rtf,AE-Related Dose Adjustment Assessments,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L011,Listing,ADAE,l_ae.sas,L011-Adverse-Events.rtf,Adverse Events,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L012,Listing,ADAE,l_ae_special.sas,L012-AE-Details.rtf,Events with Blank Treatment-Emergent Flag,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L013,Listing,ADAE,l_ae_special.sas,L013-AE-Details.rtf,Serious Treatment-Emergent Events,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L014,Listing,ADAE,l_ae_special.sas,L014-AE-Details.rtf,Severe Treatment-Emergent Events,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L015,Listing,ADAE,l_ae_special.sas,L015-AE-Details.rtf,Events with Death Criterion Flag,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L016,Listing,ADSL,l_disposition.sas,L016-Deaths.rtf,Reported Deaths and Interval from Last Dose,Subjects with DTHFL = Y,One row per selected subject.
+L017,Listing,ADVS,l_measurements.sas,L017-Supine-Vitals.rtf,Recumbent Blood Pressure and Pulse,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L018,Listing,ADVS,l_measurements.sas,L018-Standing-Vitals.rtf,Standing Blood Pressure and Pulse at One and Three Minutes,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L019,Listing,ADEG,l_measurements.sas,L019-ECG-Acquisitions.rtf,Individual ECG Acquisitions by Visit and Time Point,Safety Set,Individual acquisitions with EGSEQ and no derivation type.
+L020,Listing,ADEG,l_measurements.sas,L020-ECG-Averages.rtf,Average ECG Measurements by Visit,Safety Set,Derived averages only; do not combine with individual acquisitions.
+L021,Listing,ADLB,l_labs.sas,L021-Hematology.rtf,Hematology Results by Visit,Safety Set,Retain selected original and derived laboratory rows and display DTYPE.
+L022,Listing,ADLB,l_labs.sas,L022-Abnormal-Hematology.rtf,Hematology Results Outside the Reference Range,Safety Set,Retain selected original and derived laboratory rows and display DTYPE.
+L023,Listing,ADLB,l_labs.sas,L023-Chemistry.rtf,Chemistry Results by Visit,Safety Set,Retain selected original and derived laboratory rows and display DTYPE.
+L024,Listing,ADLB,l_labs.sas,L024-Abnormal-Chemistry.rtf,Chemistry Results Outside the Reference Range,Safety Set,Retain selected original and derived laboratory rows and display DTYPE.
+L025,Listing,ADVS,l_measurements.sas,L025-Temperature.rtf,Temperature Measurements by Visit,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L026,Listing,ADPC,l_measurements.sas,L026-Postdose-Results.rtf,Postdose Xanomeline Samples and Quantitation Limits,Safety Set,Original postdose XAN records with ANL02FL=Y; exclude derived rows. No additional imputation.
+L027,Listing,ADSL,l_disposition.sas,L027-Outside-Safety.rtf,Subjects Outside the Safety Set,Subjects with SAFFL = N,One row per selected subject.
+L028,Listing,ADSL,l_disposition.sas,L028-Key-Dates.rtf,Safety Membership and Key Date Availability,All ADSL Subjects,One row per selected subject.
+L029,Listing,ADCM,l_mh_cm.sas,L029-Medication-Details.rtf,Prior and Concomitant Medication Records,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L030,Listing,ADCM,l_mh_cm.sas,L030-On-Treatment-Details.rtf,On-Treatment Medication Classes and Indications,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L031,Listing,ADCM,l_mh_cm.sas,L031-Prior-Details.rtf,Prior Medications and Administration Routes,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L032,Listing,ADCM,l_mh_cm.sas,L032-Follow-Up-Details.rtf,Follow-up Medication Dates and Indications,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L033,Listing,ADSL,l_demog.sas,L033-Demographics.rtf,Demographics and Treatment Assignment,All ADSL Subjects,One row per selected subject.
+L034,Listing,ADVS,l_measurements.sas,L034-Baseline-Body.rtf,Baseline Anthropometric Measurements,Safety Set,"Align measurements by subject and applicable visit, date and time point. Distinguish absent records from missing values."
+L035,Listing,ADSL,l_disposition.sas,L035-Assignment-Differences.rtf,Differences Between Planned and Actual Treatment,Safety Subjects with Different Assignments,One row per selected subject.
+L036,Listing,ADEX,l_exposure.sas,L036-Adjustment-Details.rtf,Dose Adjustment Assessments by Parameter Level,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L037,Listing,ADSL,l_disposition.sas,L037-Study-Disposition.rtf,Study Disposition and Treatment Dates,Safety Set,One row per selected subject.
+L038,Listing,ADSL,l_disposition.sas,L038-Discontinued-Follow-Up.rtf,Follow-up of Subjects Who Discontinued the Study,Subjects with EOSSTT = DISCONTINUED,One row per selected subject.
+L039,Listing,ADEX,l_exposure.sas,L039-Dosing-Intervals.rtf,Administered Dose by Constant Dosing Interval,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L040,Listing,ADEX,l_exposure.sas,L040-Planned-vs-Actual.rtf,Planned and Administered Doses by Interval,Safety Set,Pair actual and planned intervals by subject and source sequence; retain unmatched records.
+L041,Listing,ADEX,l_exposure.sas,L041-Overall-Exposure.rtf,Overall Exposure per Safety Subject,Safety Set,Display exposure parameters by subject; distinguish absent and missing values.
+L042,Listing,ADEX,l_exposure.sas,L042-Period-Exposure.rtf,Planned Dose and Exposure in Weeks 2 to 24 per Safety Subject,Safety Set,Display exposure parameters by subject; distinguish absent and missing values.
+L043,Listing,ADAB,l_measurements.sas,L043-Binding-Antibody.rtf,Binding Antibody Titers and Interpreted Sample Results,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L044,Listing,ADAB,l_measurements.sas,L044-Neutralizing-Antibody.rtf,Neutralizing Antibody Measurements and Interpretations,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L045,Listing,ADSL,l_disposition.sas,L045-Screening-Pathway.rtf,Screening and Randomization Pathway by Site,All ADSL Subjects,One row per selected subject.
+L046,Listing,ADLB,l_labs.sas,L046-Urinalysis.rtf,Urinalysis Results by Visit,Safety Set,Retain selected original and derived laboratory rows and display DTYPE.
+L047,Listing,ADLB,l_labs.sas,L047-Liver-Tests.rtf,Liver Chemistry Results Relative to the Upper Limit of Normal,Safety Set,Retain selected original and derived laboratory rows and display DTYPE.
+L048,Listing,ADMH,l_mh_cm.sas,L048-Medical-History.rtf,Medical History Records by System Organ Class and Preferred Term,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L049,Listing,ADMH,l_mh_cm.sas,L049-Prespecified-History.rtf,Prespecified Medical History Assessments,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L050,Listing,ADMH,l_mh_cm.sas,L050-History-End-Date.rtf,Medical History Records with Analysis End Date,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L051,Listing,ADMH,l_mh_cm.sas,L051-History-Missing-End.rtf,Medical History Records Missing Analysis End Date,Safety Set,List all selected records with subject identification; no sampling or record limit.
+L052,Listing,ADSL,l_disposition.sas,L052-Randomization.rtf,Randomization and Treatment Assignment by Site,Randomized Subjects,One row per selected subject.
+L053,Listing,ADSL,l_disposition.sas,L053-Treatment-Initiation.rtf,Time from Randomization to First Dose,Treated Subjects,One row per selected subject.
+L054,Listing,ADSL,l_disposition.sas,L054-Screen-Failures.rtf,Screen Failure Dates and Demographics,Screen Failures,One row per selected subject.
+L055,Listing,ADVS,l_measurements.sas,L055-Hemodynamic-Profile.rtf,Hemodynamic Profile by Position and Visit,Safety Set,"Align measurements by subject and applicable visit, date and time point. Distinguish absent records from missing values."
+L056,Listing,ADVS,l_measurements.sas,L056-Body-Profile.rtf,Weight Body Indices and Temperature by Visit,Safety Set,"Align measurements by subject and applicable visit, date and time point. Distinguish absent records from missing values."

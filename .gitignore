@@ -1,0 +1,20 @@
+# Source-only distribution: exclude run outputs, input data and local files by default.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/00_master.sas
+!/01_config.sas
+
+!/macros/
+!/macros/*.sas
+!/tables/
+!/tables/*.sas
+!/listings/
+!/listings/*.sas
+!/qc/
+!/qc/*.sas
+
+!/metadata/
+!/metadata/report_catalog.csv
+!/metadata/required_datasets.csv

@@ -1,0 +1,186 @@
+/**************************************************************************
+ Dummy183 SAS v1.0 | CDISCPILOT01 | SAS 9.4
+ Program   : 00_master.sas
+ Purpose   : Load modules, validate selections and dispatch reports
+**************************************************************************/
+/* Submit 01_config.sas, not this module in isolation. */
+%macro require_config;
+    %if not %symexist(D183Sep) or not %symexist(CodeDir) or not %symexist(AdamDir)
+        or not %symexist(OutputDir) or not %symexist(Only) %then %do;
+        %put ERROR: [Dummy183] Start the suite by submitting 01_config.sas.;
+        %abort cancel;
+    %end;
+%mend;
+%require_config;
+
+%let TableLines=18;
+%let ListingLines=18;
+%let Customer=pharmaverse test data;
+
+%global RunDir OutputDSName OutputPROGName SourceText ProtNum RowLabel SpanLabel
+        _ok _reason _id _kind _stem _empty _NTRT _NCOL _COLS _NP _OutRTF _NLIST _LCOLS;
+%let RunDir=&OutputDir.&D183Sep.dummy183-run-%sysfunc(datetime(),b8601dt15.);
+
+%macro load_module(path);
+    %local module;
+    %let module=&CodeDir.&D183Sep.%sysfunc(translate(&path,&D183Sep,/));
+    %if not %sysfunc(fileexist(&module)) %then %do;
+        %put ERROR: [Dummy183] Missing module &module.. Extract the full archive before running.;
+        %abort cancel;
+    %end;
+    %include "&module";
+%mend;
+
+%load_module(macros/setup.sas);
+%load_module(macros/pharmaverse_style.sas);
+%load_module(macros/statistics.sas);
+%load_module(macros/tables.sas);
+%load_module(macros/listings.sas);
+%load_module(macros/adsl.sas);
+%load_module(macros/events.sas);
+%load_module(macros/grouped.sas);
+%load_module(macros/measurements.sas);
+%load_module(tables/t_demog.sas);
+%load_module(tables/t_disposition.sas);
+%load_module(tables/t_vs.sas);
+%load_module(tables/t_ae_socpt.sas);
+%load_module(tables/t_ae_overview.sas);
+%load_module(tables/t_exposure.sas);
+%load_module(tables/t_mh.sas);
+%load_module(tables/t_cm.sas);
+%load_module(tables/t_ae_time.sas);
+%load_module(tables/t_ae_relationship.sas);
+%load_module(tables/t_ae_severity.sas);
+%load_module(tables/t_bds_numeric.sas);
+%load_module(tables/t_bds_categories.sas);
+%load_module(tables/t_ae_grades.sas);
+%load_module(listings/l_ae.sas);
+%load_module(listings/l_demog.sas);
+%load_module(listings/l_disposition.sas);
+%load_module(listings/l_ae_special.sas);
+%load_module(listings/l_mh_cm.sas);
+%load_module(listings/l_exposure.sas);
+%load_module(listings/l_measurements.sas);
+%load_module(listings/l_labs.sas);
+%load_module(qc/adsl_checks.sas);
+%load_module(qc/event_checks.sas);
+%load_module(qc/measurement_checks.sas);
+%load_module(qc/suite_checks.sas);
+
+%macro dispatch(id,program);
+    %if &Only=ALL or %sysfunc(indexw(&Only,&id))>0 %then %do;
+        %let OutputPROGName=&program;
+        %put NOTE: [Dummy183] Starting &id from &program..sas;
+        %&id;
+        %guard(&id);
+    %end;
+%mend;
+
+%macro run_suite;
+    %local ids i token planned actual failures selected core_ids subject_ids event_ids measurement_ids rows pending121;
+    %let pending121=0;
+    %let core_ids=T001 T003 T076 T094 L011 L033;
+    %let subject_ids=T002 T005 T006 T007 T008 T009 T010 T011 T012 T013 T014 T015 T016 T017 T019
+                L016 L027 L028 L035 L037 L038 L045 L052 L053 L054;
+    %event_jobs(register_event);
+    %let event_ids=%sysfunc(compbl(&event_ids));
+    %if %sysfunc(countw(&event_ids)) ne 100 %then %do; %fatal(Incomplete event registry.); %end;
+    %measurement_jobs(register_measurement);
+    %let measurement_ids=%sysfunc(compbl(&measurement_ids));
+    %if %sysfunc(countw(&measurement_ids)) ne 52 %then %do; %fatal(Incomplete measurement registry.); %end;
+    %let ids=&core_ids &subject_ids &event_ids &measurement_ids;
+    %if not %length(%superq(Only)) %then %do;
+        %fatal(Only cannot be empty.);
+    %end;
+    %let Only=%upcase(%sysfunc(strip(%sysfunc(compbl(%superq(Only))))));
+    %if %sysfunc(countw(&ids)) ne 183 %then %do; %fatal(Incomplete report registry.); %end;
+    %let planned=0;
+    %if &Only=ALL %then %let planned=%sysfunc(countw(&ids));
+    %else %do;
+        %do i=1 %to %sysfunc(countw(&Only,%str( )));
+            %let token=%scan(&Only,&i,%str( ));
+            %if %sysfunc(indexw(&ids,&token))=0 %then %do;
+                %fatal(Unknown report ID &token.. Valid choices: ALL or &ids);
+            %end;
+            %if &planned>0 %then %do;
+                %if %sysfunc(indexw(&selected,&token))>0 %then %do;
+                    %fatal(Duplicate report ID &token);
+                %end;
+            %end;
+            %let selected=&selected &token;
+            %let planned=%eval(&planned+1);
+        %end;
+    %end;
+    %if &TableLines<8 or &ListingLines<4 %then %do;
+        %fatal(Page budgets too small.);
+    %end;
+    %guard(Loading report modules);
+    %initialize;
+    %guard(Initializing study);
+    %put NOTE: [Dummy183] Run directory: &RunDir;
+    %dispatch(T001,t_demog);
+    %dispatch(T002,t_demog);
+    %dispatch(T003,t_vs);
+    %dispatch(T005,t_demog);
+    %dispatch(T006,t_disposition);
+    %dispatch(T007,t_disposition);
+    %dispatch(T008,t_disposition);
+    %dispatch(T009,t_disposition);
+    %dispatch(T010,t_disposition);
+    %dispatch(T011,t_disposition);
+    %dispatch(T012,t_disposition);
+    %dispatch(T013,t_disposition);
+    %dispatch(T014,t_disposition);
+    %dispatch(T015,t_disposition);
+    %dispatch(T016,t_disposition);
+    %dispatch(T017,t_disposition);
+    %dispatch(T019,t_disposition);
+    %dispatch(T076,t_ae_socpt);
+    %dispatch(T094,t_ae_overview);
+    %dispatch(L011,l_ae);
+    %dispatch(L016,l_disposition);
+    %dispatch(L027,l_disposition);
+    %dispatch(L028,l_disposition);
+    %dispatch(L033,l_demog);
+    %dispatch(L035,l_disposition);
+    %dispatch(L037,l_disposition);
+    %dispatch(L038,l_disposition);
+    %dispatch(L045,l_disposition);
+    %dispatch(L052,l_disposition);
+    %dispatch(L053,l_disposition);
+    %dispatch(L054,l_disposition);
+    proc sql;
+        create table _tlf_report_checks (report char(8), test char(80), observed num, expected num);
+    quit;
+    %event_jobs(run_event);
+    %measurement_jobs(run_measurement);
+    data _null_;
+        length requested $2000;
+        set qc.RunStatus;
+        requested=symget('Only');
+        if requested ne 'ALL' and not indexw(requested,strip(ID)) then do;
+            putlog 'ERROR: Unexpected report ID: ' ID=;
+            abort cancel;
+        end;
+        file "&RunDir.&D183Sep.Run-Status.txt" lrecl=3000;
+        if _n_=1 then put 'ID | TYPE | STATUS | OUTPUT STEM | DETAIL';
+        put ID ' | ' KIND ' | ' STATUS ' | ' STEM ' | ' DETAIL;
+    run;
+    proc sql noprint;
+        select count(*), count(distinct ID), count(*)-sum(STATUS in ('GENERATED','GENERATED-EMPTY'))
+        into :rows trimmed, :actual trimmed, :failures trimmed from qc.RunStatus;
+    quit;
+    %guard(Writing report status);
+    %put NOTE: [Dummy183] Planned=&planned DistinctIDs=&actual FailedOrBlocked=&failures;
+    %if &rows ne &planned or &actual ne &planned or &failures ne &pending121 %then %do;
+        %fatal(Report missing or blocked. Inspect &RunDir.&D183Sep.Run-Status.txt);
+    %end;
+    %suite_checks;
+    %if &pending121 %then %do;
+        %fatal(T121 BLOCKED - inconsistent PK records. QC of generated reports passed. Review QC.T121issues before rerunning T121.);
+    %end;
+    %put NOTE: [Dummy183] &actual reports generated. Checks passed. Check Word layout separately.;
+    %put NOTE: [Dummy183] Results: &RunDir;
+%mend;
+
+%run_suite;
